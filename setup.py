@@ -1,10 +1,10 @@
 from setuptools import find_packages, setup  # noqa: I001
-from typing import List
+from typing import List  # noqa: UP035
 
 HYPEN_E_DOT = "-e ."
 
 
-def get_requirements(file_path: str) -> List[str]:
+def get_requirements(file_path: str) -> List[str]:  # noqa: UP006
     """
     this function will return the list of the requirements
     """
