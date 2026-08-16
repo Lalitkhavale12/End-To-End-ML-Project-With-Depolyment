@@ -1,6 +1,6 @@
 # In this file, we are handling the logging of our project.
 
-import logging  # noqa: I001
+import logging  # noqa: I001, RUF100
 import os
 from datetime import datetime
 
